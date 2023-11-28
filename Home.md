@@ -1,1 +1,56 @@
-This site lists and describes the various software tools, scripts and utilities SFU Archives uses to manage work in its digital repository. It is a work in-progress, with updates as new sections are completed.
+This site lists and describes the various software tools, scripts and utilities SFU Archives uses to manage work in its digital repository. Each section gives brief instructions for installation, configuration and usages of a given tool. The site is a work in-progress, and new sections will be added as they are completed.
+
+Note that most of these tools **cannot** be installed on an SFU managed machine (PC or Mac) unless you have administrator access.
+
+### Digital Repository Utilities
+- [[Recent Changes and Additions]]
+
+### Utilities
+- [[Access-to-Memory (AtoM|AtoM]]: SFU Archives' online access platform and catalog of archival descriptions. Documentation on [AtoM Guidelines and Processing Resources site](https://github.com/SFU-Archives/atom-guidelines-processing-resources).
+
+- [[AIS Database]]: custom FileMaker database used to manage information relating to accessions (Archives module) and AIPs (Repository module). Documentation on the [AIS Database site](https://github.com/SFU-Archives/ais-database).
+
+- [[Archivematica]]: SFU Archives' main digital preservation platform. Documentation on the [Archivematica Manual site](https://github.com/SFU-Archives/archivematica-manual).
+
+- [[AtoM Importer]]: online app for transforming custom Excel spreadsheets to the standard AtoM csv import template. Documentation on [AtoM Guidelines and Processing Resources site](https://github.com/SFU-Archives/atom-guidelines-processing-resources/blob/main/resources/atom-importer.md); online converter on the Archives' [Shiny Apps site]((https://sfuarchives.shinyapps.io/atom_import/)
+
+- [[Bagger]]: desktop application for packaging and validating transfers.
+
+- [[Brunnhilde]]: characterization tool for analyzing files transferred to Archives.
+
+- [[ClamAV]]: antivirus engine used to check for malware in digital transfers.
+
+- [[Contact-Sheet Maker]]: Python script to create a set of thumbnail images as a pdf document from a folder of digital photographs.
+
+- [[DART]] (Digital Archivists' Resource Tool): desktop application for packaging and validating digital transfers; as of Fall 2023, Archives is investigating as a replacement for [[Bagger]] and [[SFU MoveIt]].
+
+- [[DIP Munger Scripts]]: command-line scripts for retrieving offline DIPs from storage for upload to AtoM.
+
+- [[ePADD]]: open-source software for processing and providing access to email archives.
+
+- [[Extent Calculator]]: online app for calculating fonds and series extents from box types. Documentation on [AtoM Guidelines and Processing Resources site](https://github.com/SFU-Archives/atom-guidelines-processing-resources/blob/main/resources/extent-calculator.md); online calculator on the Archives' Shiny Apps site.
+
+- [[Fixity]]: open-source utility for verifying checksums of stored packages.
+
+- [][Homebrew]]: Open-source software package management system used to install various programs and command-line utilities on a Mac.
+
+- [[maildir2mbox Script]]: Python script for converting email from `maildir` to `mbox` formats.
+
+- [[msg2eml Script]]: Python script for converting `msg` email files to `eml` format.
+
+- [[OfflineIMAP]]: command-line utility for exporting email from an active system in `maildir` format.
+
+- [[Resolution Calculator]]: online app for calculating scanning resolutions for digitizing photographic materials (negatives, slides, prints). Documentation on [AtoM Guidelines and Processing Resources site](https://github.com/SFU-Archives/atom-guidelines-processing-resources/blob/main/resources/resolution-calculator.md); online calculator on the Archives' [Shiny App site]((https://sfuarchives.shinyapps.io/resolution_calculator/).
+
+- [[rsync]]: command-line utility for copying and moving digital files.
+
+- [[SFU MoveIt]]: desktop packaging utility created by SFU Archives to support digital transfers; retired in the Fall of 2023.
+
+- [[SFU Vault]]: SFU's cloud service for file sharing and storage; used in digital transfer.
+
+- [[Tree]]: command-line utility for analyzing the directory structure of digital transfers.
+
+
+```
+Last updated: Nov 28, 2023
+```
