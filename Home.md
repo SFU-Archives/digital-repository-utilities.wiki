@@ -10,7 +10,7 @@ Note that most of these tools **cannot be installed on an SFU managed machine (P
 
 - [[AIS Database]]: custom FileMaker database used to manage information relating to accessions (Archives module) and AIPs (Repository module). Documentation on the [AIS Database site](https://github.com/SFU-Archives/ais-database).
 
-- [[Archivematica]]: SFU Archives' main digital preservation platform. Documentation on the [Archivematica Manual site](https://github.com/SFU-Archives/archivematica-manual).
+- [[Archivematica]]: SFU Archives' main digital preservation platform. Documentation on the [Archivematica Manual site](https://github.com/SFU-Archives/archivematica-manual/wiki).
 
 - [[AtoM Importer]]: online app for transforming custom Excel spreadsheets to the standard AtoM csv import template. Documentation on [AtoM Guidelines and Processing Resources site](https://github.com/SFU-Archives/atom-guidelines-processing-resources/blob/main/resources/atom-importer.md); online converter on the Archives' [Shiny Apps site](https://sfuarchives.shinyapps.io/atom_import/)
 
