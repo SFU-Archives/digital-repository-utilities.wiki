@@ -11,9 +11,9 @@ Note that as of June 2022, SFU Archives also uses the proprietary software [[Ema
 - [Code](#code)
 
 ## Download
-The script is stored on the Archives' shared drive at `ITM002-40`. The code is directly available from this GitHub repository at [this link].
+The script is stored on the Archives' shared drive at `ITM002-40`. The code is directly available from this GitHub repository at [this link](https://github.com/SFU-Archives/digital-repository-utilities/blob/master/downloads/maildir2mbox2.py).
 
-Once downloaded, it can be run from any location on your computer.
+Once downloaded, the script can be run from any location on your computer.
 
 ## Configuration
 None required.
