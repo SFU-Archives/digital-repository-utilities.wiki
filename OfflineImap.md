@@ -2,7 +2,7 @@
 
 [OfflineIMAP](http://www.offlineimap.org) is an open-source command line utility that exports email messages and attachments from an IMAP-based system in [maildir format](https://github.com/SFU-Archives/email-archiving/blob/master/overview/formats.md#maildir).
 
-SFU Archives uses it in the email transfer workflow to export email from SFU Mail. The Archives then runs [[maildir2mbox]] or [[Emailchemy]] to convert the `maildir` email into **mbox** format for ingest to [[ePADD]] (archival processing) and [[Archivematica]] (long-term preservation).
+SFU Archives uses it in the email transfer workflow to export email from SFU Mail. The Archives then runs [[maildir2mbox|maildir2mbox Script]] or [[Emailchemy]] to convert the `maildir` email into **mbox** format for ingest to [[ePADD]] (archival processing) and [[Archivematica]] (long-term preservation).
 
 ## Contents
 - [Install](#install)
