@@ -1,6 +1,6 @@
-This site lists and describes the various software tools, scripts and utilities SFU Archives uses to manage work in its digital repository. Each section gives brief instructions for installation, configuration and usages of a given tool. The site is a work in-progress, and new sections will be added as they are completed.
+This site lists and describes the various software tools, scripts and utilities SFU Archives uses to manage work in its digital repository. Each section gives brief instructions for installation, configuration and usage of a given tool. The site is a work in-progress, and new sections will be added as they are completed.
 
-Note that most of these tools **cannot** be installed on an SFU managed machine (PC or Mac) unless you have administrator access.
+Note that most of these tools **cannot be installed on an SFU managed machine (PC or Mac) unless you have administrator access.**
 
 ### Digital Repository Utilities
 - [[Recent Changes and Additions]]
@@ -12,11 +12,11 @@ Note that most of these tools **cannot** be installed on an SFU managed machine 
 
 - [[Archivematica]]: SFU Archives' main digital preservation platform. Documentation on the [Archivematica Manual site](https://github.com/SFU-Archives/archivematica-manual).
 
-- [[AtoM Importer]]: online app for transforming custom Excel spreadsheets to the standard AtoM csv import template. Documentation on [AtoM Guidelines and Processing Resources site](https://github.com/SFU-Archives/atom-guidelines-processing-resources/blob/main/resources/atom-importer.md); online converter on the Archives' [Shiny Apps site]((https://sfuarchives.shinyapps.io/atom_import/)
+- [[AtoM Importer]]: online app for transforming custom Excel spreadsheets to the standard AtoM csv import template. Documentation on [AtoM Guidelines and Processing Resources site](https://github.com/SFU-Archives/atom-guidelines-processing-resources/blob/main/resources/atom-importer.md); online converter on the Archives' [Shiny Apps site](https://sfuarchives.shinyapps.io/atom_import/)
 
 - [[Bagger]]: desktop application for packaging and validating transfers.
 
-- [[Brunnhilde]]: characterization tool for analyzing files transferred to Archives.
+- [[Brunnhilde]]: characterization tool for analyzing files transferred to Archives and to support archival appraisal, arrangement and description.
 
 - [[ClamAV]]: antivirus engine used to check for malware in digital transfers.
 
