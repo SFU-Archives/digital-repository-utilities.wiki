@@ -26,6 +26,8 @@ Note that most of these tools **cannot be installed on an SFU managed machine (P
 
 - [[DIP Munger Scripts]]: command-line scripts for retrieving offline DIPs from storage for upload to AtoM.
 
+- [[Emailchemy]]: email migration and conversion software that can convert email to various open formats.
+
 - [[ePADD]]: open-source software for processing and providing access to email archives.
 
 - [[Extent Calculator]]: online app for calculating fonds and series extents from box types. Documentation on [AtoM Guidelines and Processing Resources site](https://github.com/SFU-Archives/atom-guidelines-processing-resources/blob/main/resources/extent-calculator.md); online calculator on the Archives' Shiny Apps site.
