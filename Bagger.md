@@ -1,6 +1,8 @@
 Bagger is open-source, java-based desktop application for creating, editing, and validating Bags – i.e. packages of data files that adhere to the [BagIt specification](https://tools.ietf.org/html/rfc8493). Bagger was developed by the Library of Congress. The latest version ([2.8.1](https://github.com/LibraryOfCongress/bagger/releases/tag/v2.8.1)) was released in April 2018 but is no longer actively maintained.
 
-<img align="center" src="https://github.com/SFU-Archives/digital-repository-utilities/blob/master/screenshots/bagger.png">
+<img align="center" width="600" src="https://github.com/SFU-Archives/digital-repository-utilities/blob/master/screenshots/bagger.png">
+
+<br>
 
 SFU Archives initially used Bagger in its digital transfer workflow to validate transfer packages received and add validation metadata. The Archives had its own preferred Bag-creating packager [[SFU MoveIt]] and used Bagger only for validation purposes.
 
