@@ -14,7 +14,7 @@ SFU Archives uses it in the email transfer workflow to export email from SFU Mai
 Install **OfflineIMAP** with [Homebrew](homebrew.md).
 
 ```
-brew install offline-imap`
+brew install offline-imap
 ```
 
 ## Configuration
@@ -66,6 +66,6 @@ The script will output all email and attachments to the `localfolders` location 
 - [OfflineIMAP project site](http://www.offlineimap.org)
 - [SFU Archives email transfer procedures](https://github.com/SFU-Archives/email-archiving/blob/master/archivists/overview.md)
 
-````
+```
 Last updated: Nov 28, 2023
 ```

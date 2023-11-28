@@ -34,7 +34,7 @@ Note that most of these tools **cannot be installed on an SFU managed machine (P
 
 - [[Fixity]]: open-source utility for verifying checksums of stored packages.
 
-- [][Homebrew]]: Open-source software package management system used to install various programs and command-line utilities on a Mac.
+- [[Homebrew]]: Open-source software package management system used to install various programs and command-line utilities on a Mac.
 
 - [[maildir2mbox Script]]: Python script for converting email from `maildir` to `mbox` formats.
 
@@ -42,7 +42,7 @@ Note that most of these tools **cannot be installed on an SFU managed machine (P
 
 - [[OfflineIMAP]]: command-line utility for exporting email from an active system in `maildir` format.
 
-- [[Resolution Calculator]]: online app for calculating scanning resolutions for digitizing photographic materials (negatives, slides, prints). Documentation on [AtoM Guidelines and Processing Resources site](https://github.com/SFU-Archives/atom-guidelines-processing-resources/blob/main/resources/resolution-calculator.md); online calculator on the Archives' [Shiny App site]((https://sfuarchives.shinyapps.io/resolution_calculator/).
+- [[Resolution Calculator]]: online app for calculating scanning resolutions for digitizing photographic materials (negatives, slides, prints). Documentation on [AtoM Guidelines and Processing Resources site](https://github.com/SFU-Archives/atom-guidelines-processing-resources/blob/main/resources/resolution-calculator.md); online calculator on the Archives' [Shiny App site](https://sfuarchives.shinyapps.io/resolution_calculator/).
 
 - [[rsync]]: command-line utility for copying and moving digital files.
 
