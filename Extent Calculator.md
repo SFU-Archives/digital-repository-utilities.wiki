@@ -1,5 +1,5 @@
-The [Extent Calculator](https://sfuarchives.shinyapps.io/extent_calculator/) is an online app created in `R` by Kelsey Poloney, hosted on the Archives' `shinyapps` site.
-- For code documentation, see the [developer's Github page]()
+The **Extent Calculator** is an online app created in `R` by Kelsey Poloney, hosted on the Archives' [shinyapps site](https://sfuarchives.shinyapps.io/extent_calculator/).
+- For code documentation, see the [developer's Github page](https://github.com/kpoloney/extentcalc_shiny).
 
 The Calculator provides an interface for determining an extent in linear metres based on standard box sizes.
 - `URC tote box` = 33.33 cm
@@ -7,7 +7,7 @@ The Calculator provides an interface for determining an extent in linear metres 
 - `Small box` [small archival container] = 6.5 cm
 
 The linear metre measure is mostly used for textual records. Non-textual records are typically stored in other box types, e.g. `clamshell boxes` (photographs) and `cassette boxes` (audiotapes) or directly to shelf (`map cabinet`). Their extent is more typically expressed as a count of items rather than in linear metres. This is also true of textual records stored flat in `newspaper boxes` or digitally on `optical discs`.
-- For more on expressing extents, see the [data entry guidelines for the AtoM Physical description field](../archival-description/physical-description-area.md).
+- For more on expressing extents, see the [Data entry guidelines for the AtoM Physical description field](https://github.com/SFU-Archives/atom-guidelines-processing-resources/blob/main/archival-description/physical-description-area.md).
 
 Use the `Complete boxes` section to get the extent of a set of boxes belonging to the same unit (e.g. at the `fonds` level).
 - Enter the quantities in the appropriate box fields.
@@ -31,5 +31,13 @@ For example, in a typical scenario `series x`:
 This method assumes all files in a box are roughly the same size (= `average file size`).
 - This is not always the case, but it gives a good ballpark estimate that can manually revised as needed for outliers.
 
----
-###### Last updated: Jan 25, 2022
+## Links
+- [Online app](https://sfuarchives.shinyapps.io/extent_calculator/)
+- [Developer's Github site](https://github.com/kpoloney/extentcalc_shiny)
+
+## Screenshot
+![](https://github.com/SFU-Archives/digital-repository-utilities/blob/master/screenshots/extent-calculator.png)
+
+```
+Last updated: Nov 30, 2023
+```
