@@ -12,8 +12,8 @@ You can use the Calculator to determine scanning resolutions for any sized objec
 - 300 dpi for larger graphic materials (posters, maps) digitized with the poster scanner.
 
 ## Links
-- [Online app](https://sfuarchives.shinyapps.io/resolution_calculator/))
-- [Developer's Github site](https://github.com/kpoloney/resolution_calculator).
+- [Online app](https://sfuarchives.shinyapps.io/resolution_calculator/)
+- [Developer's Github site](https://github.com/kpoloney/resolution_calculator)
 
 ## Screenshot
 ![](https://github.com/SFU-Archives/digital-repository-utilities/blob/master/screenshots/resolution-calculator.png)
