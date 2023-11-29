@@ -6,7 +6,7 @@ Note that most of these tools **cannot be installed on an SFU managed machine (P
 
 - [[Recent Changes and Additions]]
 
-- [[Access-to-Memory (AtoM|AtoM]]: SFU Archives' online access platform and catalog of archival descriptions. Documentation on [AtoM Guidelines and Processing Resources site](https://github.com/SFU-Archives/atom-guidelines-processing-resources).
+- [[Access-to-Memory (AtoM)|AtoM]]: SFU Archives' online access platform and catalog of archival descriptions.
 
 - [[AIS Database]]: custom FileMaker database used to manage information relating to accessions (Archives module) and AIPs (Repository module). Documentation on the [AIS Database site](https://github.com/SFU-Archives/ais-database).
 
