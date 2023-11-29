@@ -12,6 +12,7 @@ The **AtoM Importer** is a web application written in `R`, developed by Kelsey P
 - [Create custom import templates](#create-custom-import-templates)
   - [Field mapping guidance](#field-mapping-guidance)
 - [Links](#links)
+- [Screenshot](#screenshot)
 
 The Archives typically requires only minimal description at the **file** and **item** levels – simple lists giving only `Reference code`, `Title`, `Dates`, `Access status`, and `Container number`. It is time-consuming to enter these lists manually in AtoM, record-by-record. As an alternative, you can create a file or item list using an Excel import template and import it to AtoM. You can also use import templates for fuller series descriptions or to update / overwrite existing AtoM descriptions at any level.
 
@@ -169,6 +170,9 @@ To set default text that will be imported into every record:
 
 **AtoM import documentation**
 - [CSV Import, v2.7 (Artefactual)](https://www.accesstomemory.org/en/docs/2.7/user-manual/import-export/csv-import/#csv-import)
+
+## Screenshot
+![](https://github.com/SFU-Archives/digital-repository-utilities/blob/master/screenshots/atom-importer-app.png)
 
 ```
 Last updated: Nov 30, 2023

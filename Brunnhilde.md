@@ -1,5 +1,3 @@
-![](https://github.com/SFU-Archives/digital-repository-utilities/blob/master/screenshots/brunnhilde.png)
-
 **Brunnhilde** is an open-source utility for analysis and file characterization of disk images and file directories. The app was developed and is maintained by [Tessa Walsh](https://github.com/tw4l). The app can be run in a GUI or via command line.
 
 Instructions below are given for both the GUI and command line versions, but the Archives' preference is to use the command line.
@@ -65,6 +63,9 @@ You will receive a desktop notification when Brunnhilde completes processing.
 - Brunnhilde GitHub site: https://github.com/tw4l/brunnhilde.
 - Brunnhilde GUI GitHub site: https://github.com/tw4l/brunnhilde-gui.
 - SFU Archives digital transfer procedures for archivists: [step 3.4: Analyze files](https://github.com/SFU-Archives/digital-transfer/blob/master/procedures/standard-archives/03-validation.md#34-analyze-files).
+
+## Screenshot
+![](https://github.com/SFU-Archives/digital-repository-utilities/blob/master/screenshots/brunnhilde.png)
 
 ```
 Last updated: Nov 27, 2023
