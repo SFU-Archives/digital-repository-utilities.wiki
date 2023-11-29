@@ -1,11 +1,11 @@
-This site lists and describes the various software tools, scripts and utilities SFU Archives uses to manage work in its digital repository. Each section gives brief instructions for installation, configuration and usage of a given tool. The site is a work in-progress, and new sections will be added as they are completed.
+**Digital Repository Utilities**
+
+SFU Archives uses a number of software tools, scripts and utilities to manage work in its digital repository. Documentation is organized by utilities; for each, there are brief guidelines for installation, configuration and usage. The site is a work in-progress, and new sections will be added as they are completed.
 
 Note that most of these tools **cannot be installed on an SFU managed machine (PC or Mac) unless you have administrator access.**
 
-**Digital Repository Utilities**
 - [[Recent Changes and Additions]]
 
-**Utilities**
 - [[Access-to-Memory (AtoM|AtoM]]: SFU Archives' online access platform and catalog of archival descriptions. Documentation on [AtoM Guidelines and Processing Resources site](https://github.com/SFU-Archives/atom-guidelines-processing-resources).
 
 - [[AIS Database]]: custom FileMaker database used to manage information relating to accessions (Archives module) and AIPs (Repository module). Documentation on the [AIS Database site](https://github.com/SFU-Archives/ais-database).
@@ -54,5 +54,5 @@ Note that most of these tools **cannot be installed on an SFU managed machine (P
 
 
 ```
-Last updated: Nov 28, 2023
+Last updated: Nov 29, 2023
 ```
