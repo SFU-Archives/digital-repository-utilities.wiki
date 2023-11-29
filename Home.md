@@ -22,7 +22,7 @@ Note that most of these tools **cannot be installed on an SFU managed machine (P
 
 - [[Contact-Sheet Maker]]: Python script to create a set of thumbnail images as a pdf document from a folder of digital photographs.
 
-- [[DART]] (Digital Archivists' Resource Tool): desktop application for packaging and validating digital transfers; as of Fall 2023, Archives is investigating as a replacement for [[Bagger]] and [[SFU MoveIt]].
+- [[DART]] (Digital Archivist's Resource Tool): desktop application for packaging and validating digital transfers; as of Fall 2023, Archives is investigating as a replacement for [[Bagger]] and [[SFU MoveIt]].
 
 - [[DIP Munger Scripts]]: command-line scripts for retrieving offline DIPs from storage for upload to AtoM.
 
