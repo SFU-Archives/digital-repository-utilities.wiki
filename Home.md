@@ -1,6 +1,6 @@
 **Digital Repository Utilities**
 
-SFU Archives uses a number of software tools, scripts and utilities to manage work in its digital repository. Documentation is organized by utilities; for each, there are brief guidelines for installation, configuration and usage. The site is a work in-progress, and new sections will be added as they are completed.
+SFU Archives uses a number of software tools, scripts and utilities to manage work in its digital repository. Documentation is organized by utility and provides brief guidelines for installation, configuration and usage of each tool. The site is a work in-progress, and new sections will be added as they are completed.
 
 Note that most of these tools **cannot be installed on an SFU managed machine (PC or Mac) unless you have administrator access.**
 
