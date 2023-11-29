@@ -105,8 +105,6 @@ When saving the both Excel files as csv with a Mac, `character encoding` and `li
 - Open the csv file in BBEdit and change these to "Unicode (UTF-8)" and "Unix (LF)" respectively.
 
 ### Use the online AtoM Import Converter app
-<img align="right" width="300" scr="https://github.com/SFU-Archives/digital-repository-utilities/blob/master/screenshots/atom-importer-app.png">
-
 The [AtoM Importer app](https://sfuarchives.shinyapps.io/atom_import/) is a web application that takes the two csv files (data-entry and field-mapping) and creates a standard AtoM csv import file ready for upload to AtoM.
 
 Under `Institution` select "Other".
