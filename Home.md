@@ -56,3 +56,7 @@ Note that most of these tools **cannot be installed on an SFU managed machine (P
 ```
 Last updated: Nov 29, 2023
 ```
+
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
+
+All content in this repository licensed under a [Creative Commons Attribution-NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/)
