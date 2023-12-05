@@ -1,5 +1,3 @@
-![](https://github.com/SFU-Archives/digital-repository-utilities/blob/master/screenshots/bagger.png)
-
 **Bagger** is open-source, java-based desktop application for creating, editing, and validating Bags – i.e. packages of data files that adhere to the [BagIt specification](https://tools.ietf.org/html/rfc8493). Bagger was developed by the Library of Congress. The latest version ([2.8.1](https://github.com/LibraryOfCongress/bagger/releases/tag/v2.8.1)) was released in April 2018 but is no longer actively maintained.
 
 SFU Archives initially used Bagger in its digital transfer workflow to validate transfer packages received and add validation metadata. The Archives had its own preferred Bag-creating packager [[SFU MoveIt]] and used Bagger only for validation purposes.
@@ -7,12 +5,6 @@ SFU Archives initially used Bagger in its digital transfer workflow to validate 
 Because Bagger has not been actively updated, the current version validates Bags against BagIt version 0.97 rather than 1.0 (finalized in Oct 2018). Bagger will fail packages that use "1.0" as the `BagIt-Version` in the `bagit.txt` file.
 
 In the Fall of 2023, SFU Archives decided to retire [[SFU MoveIt]]; we are now actively investigating [[DART]] as an alternative for both packaging and validation. The documentation below describes Archives' practices pre-2023.
-
-**Contents**
-- [Installation](#installation)
-- [Configuration](#configuration)
-- [Usage](#usage)
-- [Links](#links)
 
 ## Installation
 Download the latest release from the [Bagger GitHub page](https://github.com/LibraryOfCongress/bagger/releases/tag/v2.8.1) and unzip the file. This will create a `bagger-2.8.1` folder with a number of sub-directories.
@@ -57,6 +49,7 @@ For more detail about these workflows, see the Archives' [digital transfer valid
 - [Bagger GitHub page](https://github.com/LibraryOfCongress/bagger).
 - [SFU Archives](https://github.com/SFU-Archives) > [Digital Transfer](https://github.com/SFU-Archives/digital-transfer) > [Procedures for Archives](https://github.com/SFU-Archives/digital-transfer/blob/master/procedures/standard-archives/00-introduction.md) > [Validation](https://github.com/SFU-Archives/digital-transfer/blob/master/procedures/standard-archives/03-validation.md)
 
-```
-Last updated: Nov 28, 2023
-```
+## Screenshot
+![](https://github.com/SFU-Archives/digital-repository-utilities/blob/master/screenshots/bagger.png)
+
+`Last updated: Nov 28, 2023`

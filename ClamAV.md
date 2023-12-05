@@ -59,6 +59,7 @@ clamscan -ri --log=/path/to/log.txt /path/to/transfer/folder
 ## Links
 - ClamAV website: https://www.clamav.net.
 
+## Screenshot
 ![](https://github.com/SFU-Archives/digital-repository-utilities/blob/master/screenshots/clamAV.png)
 
 `Last updated: May 6, 2021
