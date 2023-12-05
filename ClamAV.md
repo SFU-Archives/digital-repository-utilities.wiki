@@ -1,14 +1,6 @@
-![](https://github.com/SFU-Archives/digital-repository-utilities/blob/master/screenshots/clamAV.png)
-
 **ClamAV** is an open-source antivirus engine that scans files for viruses and malware.
 
 The Archives uses ClamAV in the digital transfer workflow to check transfer packages and remove infected files before ingest to the repository. If you find infected files in a given transfer, you should contact the producer to advise them of the situation.
-
-**Contents**
-- [Installation](#installation)
-- [Configuration](#configuration)
-- [Usage](#usage)
-- [Links](#links)
 
 ## Installation
 Install ClamAV with `homebrew` (Mac users).
@@ -67,6 +59,7 @@ clamscan -ri --log=/path/to/log.txt /path/to/transfer/folder
 ## Links
 - ClamAV website: https://www.clamav.net.
 
-```
-Last updated: May 6, 2021
-```
+![](https://github.com/SFU-Archives/digital-repository-utilities/blob/master/screenshots/clamAV.png)
+
+`Last updated: May 6, 2021
+`
