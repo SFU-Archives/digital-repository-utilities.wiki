@@ -19,7 +19,7 @@ Each uses a slightly different set of metadata fields, as set out below.
 - `DE` = default value supplied by the profile
 
 {| class="wikitable"
-! Tag / Field !! University records !! Private org !! Personal archives !! Note
+! Field !! University records !! Private org !! Personal archives !! Note
 |-
 | Bag-Count || OP || OP || OP ||
 |-
