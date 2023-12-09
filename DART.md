@@ -65,7 +65,9 @@ Profile names should include version numbers. The Archives' profiles are current
 
 [SFU University Records Transfer](https://github.com/SFU-Archives/digital-repository-utilities/blob/master/bagit-profiles/university-records-transfer-v0-1.json)
 
-```https://raw.githubusercontent.com/SFU-Archives/digital-repository-utilities/master/bagit-profiles/university-records-transfer-v0-1.json```
+```
+https://raw.githubusercontent.com/SFU-Archives/digital-repository-utilities/master/bagit-profiles/university-records-transfer-v0-1.json
+```
 
 [Private Organization Transfer](https://github.com/SFU-Archives/digital-repository-utilities/blob/master/bagit-profiles/private-organization-transfer-v0-1.json)
 
