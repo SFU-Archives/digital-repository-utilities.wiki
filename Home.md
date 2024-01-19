@@ -4,7 +4,7 @@ SFU Archives uses a number of software tools, scripts and utilities to manage wo
 
 Note that most of these tools **cannot be installed on an SFU managed machine (PC or Mac) unless you have administrator access.**
 
-- [[Recent Changes and Additions]]
+- [Recent Changes and Additions](https://github.com/SFU-Archives/digital-repository-utilities)
 
 - [[Access-to-Memory (AtoM)|AtoM]]: SFU Archives' online access platform and catalog of archival descriptions.
 
