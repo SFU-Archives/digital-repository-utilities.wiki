@@ -1,21 +1,25 @@
-**SFU MoveIt** is
+**SFU MoveIt** is a small Python-based desktop utility for packaging digital records for transfer to the Archives as standard BagIt containers (`bags`) following the [BagIt specification](https://datatracker.ietf.org/doc/html/rfc8493). Mark Jordan of SFU Library began work on the application in 2014. Alex Garnett took over development in 2015 and the first stable version was released in 2016. In 2019, Garnett and the Archives worked on redesigning the user interface as version 2. The last release was in December 2020 (v2.0.6). The source code for the project is available on GitHub ([moveit-electron](https://github.com/axfelix/moveit-electron)).
 
-SFU Archives uses MoveIt to
+MoveIt is intended for use by records producers (university staff and private donors) who wish to transfer digital materials to Archives. From the outset, it has been available in both Mac and Windows versions. Producers create `Transfer packages` as `bags` on their desktops, then upload these to a transfer folder on SFU Vault. In the Archives workflow, an archivist would then process the transfer, using [[Bagger]] software to validate the `bag`, then ingest the transfer into Archivematica as a `Backlog AIP` (no normalization) pending later appraisal, arrangement and description.
 
+## Revision and retirement
+Two major challenges have since emerged that make SFU MoveIt difficult to use: (i) changes to SFU's computing environment; and (ii) changes to Apple's signing requirements.
 
-## Download
+Most university staff now work on computers managed by SFU's IT Services, meaning they cannot install software that is not part of SFU's Managed Software Centre. This means they cannot install SFU MoveIt. The Archives began discussions with ITS in 2023 about getting SFU MoveIt into the suite of supported tools. A Privacy Impact Assessment was done in June 2023. The Archives began work on a new iteration with some minor changes and by the summer had produced a working Windows version. A mobile version was also developed that could be installed on thumb drive as a work-around for users that cannot install the app: an archivist could take the drive, insert it on the producer's computer, and run the app from there. Testing, however, showed that even the mobile version would not work in SFU's security environment: the app needed to be installed on the producer's machine itself.
 
-**Notes**
+Work on the Mac version stalled and was finally abandoned in 2023. Apps intended for use on Mac machines must have their code signed by a certificate issued by Apple. SFU MoveIt version 2 received such a certificate. But changes to the signing requirements mean that to receive a certificate for the 2023 iteration, the underlying code would need to be substantially rewritten. SFU MoveIt uses the Electron software framework, with a hybrid Javascript and Python implementation of BagIt. Apple now requires a pure Javascript implementation. The only project with a known Electron/js implementation of BagIt is [DART](https://aptrust.github.io/dart-docs/users/getting_started/), but they themselves may abandon it (see [this thread from APTrust's GitHub site](https://github.com/APTrust/dart/issues/545)). It is not feasible for SFU to develop this on its own.
 
-## Configuration
+The Archives could conceivably continue using just the Windows version. Besides leaving our Mac users without an option, we would still need ITS to include it in the SFU Managed Software suite. ITS has expressed some reluctance to accept locally developed apps, because it does not want responsibility for ongoing maintenance and support. Currently SFU Archives has no staff who could manage technical support.
 
-**Notes**
+Given all this, the Archives decided in September 2023 to discontinue developing, supporting or using SFU MoveIt.
 
-## Usage
+## Need for an alternative
+Use of SFU MoveIt has declined over the past several years, above all because SFU staff cannot readily install it. Private donors have sometimes used the app, but even here they often face difficulties with installation. For example, on a Windows machine the user must click through a number of somewhat alarming security warnings, and this often unsettles the donor and makes them reluctant to use the app.
 
-**Notes**
+Most transfers since 2020 have accordingly been straight drag-and-drop file transfers. All the advantages of the BagIt format are lost: there are no checksums generated, timestamps may be overwritten, there is no transfer metadata completed by the producer.
 
-## Links
+With the decision to discontinue using MoveIt, the Archives began in fall 2023 to look for an alternative packager. [[Bagger]], an app created by the Library of Congress, is no longer actively maintained. The most widely used open-source tool in the archives community now appears to be [DART](https://aptrust.github.io/dart-docs/users/getting_started/) (the Digital Archivist's Resource Tool), created and maintained by [APTrust](https://aptrust.org) (the Academic Preservation Trust).
 
+In 2024 the Archives will undertake a **Privacy Impact Assessment** (PIA) and security review of [[DART]], with the goal of incorporating the app into SFU suite of supported software.
 
-###### Last updated: Jan 8, 2021
+`Last updated: Jan 19, 2024`
