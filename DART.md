@@ -61,24 +61,24 @@ The BagIt profiles must be saved (as `json` files) to a public url. This ensures
 
 DART provides two ways to export a profile: via `Settings > BagIt Profiles > Export Profile` or `Settings > Export Settings`. The `Export Profile` method creates a profile that complies with the [BagIt Profile Specificiation](x) but loses some of the richer additional information that DART supports (e.g. help text or drop-down list values). Use `Export Settings` to ensure all this information is captured in the `json` profile document that users will import.
 
-Profile names should include version numbers. The Archives' profiles are currently stored on the Archives' GitHub site at the following urls:
+Profile names should include version numbers. The Archives' profiles are currently stored on the Archives' GitHub site at the following urls, current versions are all `1.0`.
 
-[SFU University Records Transfer](https://github.com/SFU-Archives/digital-repository-utilities/blob/master/bagit-profiles/university-records-transfer-v0-1.json)
-
-```
-https://raw.githubusercontent.com/SFU-Archives/digital-repository-utilities/master/bagit-profiles/university-records-transfer-v0-1.json
-```
-
-[Private Organization Transfer](https://github.com/SFU-Archives/digital-repository-utilities/blob/master/bagit-profiles/private-organization-transfer-v0-1.json)
+[SFU University Records Transfer](https://github.com/SFU-Archives/digital-repository-utilities/blob/master/bagit-profiles/university-records-transfer-v1-0.json)
 
 ```
-https://raw.githubusercontent.com/SFU-Archives/digital-repository-utilities/master/bagit-profiles/private-organization-transfer-v0-1.json
+https://raw.githubusercontent.com/SFU-Archives/digital-repository-utilities/master/bagit-profiles/university-records-transfer-v1-0.json
 ```
 
-[Personal Archives Transfer](https://github.com/SFU-Archives/digital-repository-utilities/blob/master/bagit-profiles/personal-archives-transfer-v0-1.json)
+[Private Organization Transfer](https://github.com/SFU-Archives/digital-repository-utilities/blob/master/bagit-profiles/private-organization-transfer-v1-0.json)
 
 ```
-https://raw.githubusercontent.com/SFU-Archives/digital-repository-utilities/master/bagit-profiles/personal-archives-transfer-v0-1.json
+https://raw.githubusercontent.com/SFU-Archives/digital-repository-utilities/master/bagit-profiles/private-organization-transfer-v1-0.json
 ```
 
-`Last updated: Dec 8, 2023`
+[Personal Archives Transfer](https://github.com/SFU-Archives/digital-repository-utilities/blob/master/bagit-profiles/personal-archives-transfer-v1-0.json)
+
+```
+https://raw.githubusercontent.com/SFU-Archives/digital-repository-utilities/master/bagit-profiles/personal-archives-transfer-v1-0.json
+```
+
+`Last updated: May 15, 2024`
